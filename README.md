@@ -8,9 +8,9 @@ Di project ini saya deploy website wibe-studio (React + Vite) ke **AWS EC2** pak
 Base project dari [codebucks27/wibe-studio](https://github.com/codebucks27/wibe-studio). Bagian Docker, pipeline, deployment, monitoring, dan lain-lain saya setup sendiri.
 
 **Link:**
-- Website: http://IP-ELASTIC-KAMU
+- Website: https://lifee.my.id
 - Pipeline: https://github.com/lifeee18/wibe-studio/actions
-- Grafana: http://IP-ELASTIC-KAMU:3000 (cuma bisa dibuka dari IP saya)
+- Grafana: http://15.232.155.20:3000 (cuma bisa dibuka dari IP saya)
 
 ---
 
