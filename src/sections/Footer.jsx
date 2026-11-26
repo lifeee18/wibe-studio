@@ -176,7 +176,7 @@ const Footer = () => {
             data-scroll-speed="2"
             data-scroll-direction="horizontal"
           >
-            &copy; 2022. All Rights Reserved.
+            &copy; 2026 Muhammad Dede Angie Wibowo. All Rights Reserved.
           </span>
           <span
             data-scroll
