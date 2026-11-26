@@ -9,7 +9,7 @@ Base project dari [codebucks27/wibe-studio](https://github.com/codebucks27/wibe-
 
 **Link:**
 - Website: http://IP-ELASTIC-KAMU
-- Pipeline: https://github.com/USERNAME/wibe-studio/actions
+- Pipeline: https://github.com/lifeee18/wibe-studio/actions
 - Grafana: http://IP-ELASTIC-KAMU:3000 (cuma bisa dibuka dari IP saya)
 
 ---
@@ -21,7 +21,7 @@ push ke main
     |
 GitHub Actions
     1. build & test   -> npm ci, npm run build, npm test, build image, test container
-    2. push image     -> ghcr.io/USERNAME/wibe-studio
+    2. push image     -> ghcr.io/lifeee18/wibe-studio
     3. deploy         -> ssh ke EC2, docker compose pull & up
     |
 AWS EC2 (Ubuntu 24.04, t3.small) + Docker Compose
@@ -94,8 +94,8 @@ ssh-keygen -t ed25519 -C "github-actions-deploy" -f gh-deploy -N ""
 
 **3. Setup server** (SSH ke EC2 sebagai `ubuntu`)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/USERNAME/wibe-studio/main/scripts/setup-server.sh -o setup-server.sh
-bash setup-server.sh https://github.com/USERNAME/wibe-studio.git "isi gh-deploy.pub"
+curl -fsSL https://raw.githubusercontent.com/lifeee18/wibe-studio/main/scripts/setup-server.sh -o setup-server.sh
+bash setup-server.sh https://github.com/lifeee18/wibe-studio.git "isi gh-deploy.pub"
 sudo nano /opt/wibe-studio/.env    # ganti GRAFANA_ADMIN_PASSWORD
 ```
 
