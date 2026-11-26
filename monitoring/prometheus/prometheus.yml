@@ -1,0 +1,18 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  # Metrik HTTP aplikasi (request, status code, latency) dari Caddy
+  - job_name: caddy
+    static_configs:
+      - targets: ["caddy:9180"]
+
+  # Metrik server (CPU, RAM, disk, network)
+  - job_name: node
+    static_configs:
+      - targets: ["node-exporter:9100"]
